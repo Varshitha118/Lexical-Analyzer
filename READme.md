@@ -20,7 +20,7 @@ This project implements a Lexical Analyzer using the C programming language. It 
 - │── README.md       # Project documentation
 
 ## ▶️ How to Run
-- Step 1: Compile the code
+- Compile the code
 - gcc *.c
 - ./a.out
 
