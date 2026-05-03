@@ -14,10 +14,10 @@ This project implements a Lexical Analyzer using the C programming language. It 
 
 ## 📂 Project Structure
 
-│── main.c          # Entry point of the program
-│── lexer.c         # Core lexical analysis logic (token detection)
-│── input.txt       # Input source code file
-│── README.md       # Project documentation
+- │── main.c          # Entry point of the program
+- │── lexer.c         # Core lexical analysis logic (token detection)
+- │── input.txt       # Input source code file
+- │── README.md       # Project documentation
 
 ## ▶️ How to Run
 - Step 1: Compile the code
